@@ -1,0 +1,9 @@
+[package]
+name = "domain"
+version = "0.0.1"
+edition = "2021"
+
+# No dependencies. This is load-bearing: with nothing here, the compiler will
+# refuse any `use adapter_*::...` in this crate, so the "dependencies point
+# inward" rule is mechanical, not a diagram we hope people respect.
+[dependencies]

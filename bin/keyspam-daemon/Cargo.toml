@@ -1,0 +1,11 @@
+[package]
+name = "keyspam-daemon"
+version = "0.0.1"
+edition = "2021"
+
+# This is the composition root: the ONE crate allowed to know concrete adapters.
+[dependencies]
+domain = { path = "../../crates/domain" }
+adapter-input-null = { path = "../../crates/adapter-input-null" }
+adapter-persistence-file = { path = "../../crates/adapter-persistence-file" }
+adapter-scheduler-std = { path = "../../crates/adapter-scheduler-std" }

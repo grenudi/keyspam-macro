@@ -1,0 +1,12 @@
+# The workspace IS the architecture. Membership + each crate's own dependency
+# list encodes the onion: `domain` depends on nothing, adapters depend on
+# `domain`'s traits, and only the daemon binary depends on concrete adapters.
+[workspace]
+resolver = "2"
+members = [
+    "crates/domain",
+    "crates/adapter-input-null",
+    "crates/adapter-persistence-file",
+    "crates/adapter-scheduler-std",
+    "bin/keyspam-daemon",
+]

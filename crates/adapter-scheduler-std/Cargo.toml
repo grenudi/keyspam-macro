@@ -1,0 +1,8 @@
+[package]
+name = "adapter-scheduler-std"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+domain = { path = "../domain" }
+# A tokio-based Clock would be a drop-in replacement crate implementing the same port.

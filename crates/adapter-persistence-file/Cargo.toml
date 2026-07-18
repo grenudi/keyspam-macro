@@ -1,0 +1,8 @@
+[package]
+name = "adapter-persistence-file"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+domain = { path = "../domain" }
+# Later: serde + toml go HERE (an adapter), never in `domain`.

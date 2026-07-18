@@ -1,0 +1,8 @@
+{
+    "rust-analyzer.checkOnSave": false,
+    "rust-analyzer.diagnostics.enable": false,
+    "rust-analyzer.server.path": "/nix/store/5x0z7lf4wmnjwkfk6n19cp804l0f76fg-rust-analyzer-2026-06-15/bin/rust-analyzer",
+    "telemetry.telemetryLevel": "off",
+    "update.mode": "none",
+    "bacon-ls.logLevel": "debug"
+}
